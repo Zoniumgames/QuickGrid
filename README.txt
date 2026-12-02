@@ -1,4 +1,4 @@
-QuickGrid 0.1.0 - Zonium - prototipo experimental Windows x64
+QuickGrid 0.2.0 - Zonium - prototipo experimental Windows x64
 Requiere Rust estable MSVC y Visual Studio Build Tools C++ para compilar.
 Ejecutar en PowerShell: powershell -ExecutionPolicy Bypass -File .\COMPILAR.ps1
 En REAPER: Options > Show REAPER resource path in explorer/finder.
