@@ -1,7 +1,9 @@
 [package]
 name = "reaper_quickgrid"
-version = "0.2.0"
+version = "0.3.0"
 edition = "2021"
+authors = ["Zonium"]
+description = "Adaptive transport grid controls for REAPER"
 
 [lib]
 crate-type = ["cdylib"]
